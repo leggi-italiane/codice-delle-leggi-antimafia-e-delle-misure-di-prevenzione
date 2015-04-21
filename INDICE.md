@@ -96,6 +96,7 @@
 - [Art. 73. · Violazioni al codice della strada](art-073.md)
 - [Art. 74. · Reati del pubblico ufficiale](art-074.md)
 - [Art. 75. · Violazione degli obblighi inerenti alla sorveglianza speciale](art-075.md)
+- [Art. 75-bis. · Violazione delle misure imposte con provvedimenti d'urgenza](art-075-bis.md)
 - [Art. 76. · Altre sanzioni penali](art-076.md)
 - [Capo IV Disposizioni finali](altro/chp_XX.md)
 - [Art. 77. · Fermo di indiziato di delitto](art-077.md)
