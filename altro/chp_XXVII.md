@@ -1,1 +1,1 @@
-## LIBRO III Attivita' informative ed investigative nella lotta contro la criminalita' organizzata. Agenzia nazionale per l'amministrazione e la destinazione dei beni sequestrati e confiscati alla criminalita'organizzata. Titolo I ATTIVITA' INFORMATIVE ED INVESTIGATIVE NELLA LOTTA CONTRO LA CRIMINALITA' ORGANIZZATA Capo I Direzione distrettuale antimafia e Direzione nazionale antimafia
+## Capo VI Disposizioni concernenti gli enti locali sciolti ai sensi dell'articolo 143 del decreto legislativo 18 agosto 2000, n. 267
