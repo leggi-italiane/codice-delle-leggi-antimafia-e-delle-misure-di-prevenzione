@@ -50,6 +50,8 @@
 - [Art. 34-ter. · (Trattazione prioritaria dei procedimenti di prevenzione patrimoniale).](art-034-ter.md)
 - [XI](altro/chp_XI.md)
 - [Art. 35. · Nomina e revoca dell'amministratore giudiziario](art-035.md)
+- [Art. 35.1. · (Dichiarazione di incompatibilita').](art-035.1.md)
+- [Art. 35.2. · (Vigilanza).](art-035.2.md)
 - [Art. 35-bis. · (Responsabilita' nella gestione e controlli della pubblica amministrazione).](art-035-bis.md)
 - [Art. 36. · Relazione dell'amministratore giudiziario](art-036.md)
 - [Art. 37. · Compiti dell'amministratore giudiziario](art-037.md)
