@@ -119,6 +119,7 @@
 - [LIBRO II Nuove disposizioni in materia di documentazione antimafia Capo I Disposizioni di carattere generale](altro/chp_XXII.md)
 - [Art. 82. · Oggetto](art-082.md)
 - [Art. 83. · Ambito di applicazione della documentazione antimafia](art-083.md)
+- [Art. 83-bis. · (Protocolli di legalita')](art-083-bis.md)
 - [Capo II Documentazione antimafia](altro/chp_XXIII.md)
 - [Art. 84. · Definizioni](art-084.md)
 - [Art. 85. · Soggetti sottoposti alla verifica antimafia](art-085.md)
