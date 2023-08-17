@@ -162,7 +162,7 @@
 - [Art. 112. · (Attribuzioni degli organi dell'Agenzia)](art-112.md)
 - [Art. 113. · (Organizzazione e funzionamento dell'Agenzia)](art-113.md)
 - [Art. 113-bis. · (Disposizioni in materia di organico dell'Agenzia)](art-113-bis.md)
-- [Art. 113-ter. · (Incarichi speciali).](art-113-ter.md)
+- [Art. 113-ter. · (Incarichi speciali)](art-113-ter.md)
 - [Art. 114. · Foro esclusivo](art-114.md)
 - [XXXI](altro/chp_XXXI.md)
 - [Art. 115. · Modifiche all'articolo 23-bis della legge 13 settembre 1982, n. 646](art-115.md)
