@@ -44,7 +44,7 @@
 - [Art. 31. · Cauzione. Garanzie reali](art-031.md)
 - [Art. 32. · Confisca della cauzione](art-032.md)
 - [Art. 33. · L'amministrazione giudiziaria dei beni personali](art-033.md)
-- [Art. 34. · (L'amministrazione giudiziaria dei beni connessi ad attivita' economiche e delle aziende).](art-034.md)
+- [Art. 34. · (L'amministrazione giudiziaria dei beni connessi ad attivita' economiche e delle aziende)](art-034.md)
 - [Art. 34-bis. · (Controllo giudiziario delle aziende)](art-034-bis.md)
 - [Capo Vbis Trattazione prioritaria del procedimento](altro/chp_X.md)
 - [Art. 34-ter. · (Trattazione prioritaria dei procedimenti di prevenzione patrimoniale).](art-034-ter.md)

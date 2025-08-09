@@ -1,6 +1,6 @@
 ## Art. 34-bis. · (Controllo giudiziario delle aziende)
 
-1. Quando l'agevolazione prevista dal comma 1 dell'articolo 34 risulta occasionale, il tribunale dispone, anche d'ufficio, il controllo giudiziario delle attivita' economiche e delle aziende di cui al medesimo comma 1, se sussistono circostanze di fatto da cui si possa desumere il pericolo concreto di infiltrazioni mafiose idonee a condizionarne l'attivita'. Nel caso in cui risultino applicate le misure previste dall'articolo 94-bis, il tribunale valuta se adottare in loro sostituzione il provvedimento di cui al comma 2 , lettera b) .
+1. Quando l'agevolazione prevista dal comma 1 dell'articolo 34 risulta occasionale, il tribunale dispone, anche d'ufficio, il controllo giudiziario delle attivita' economiche e delle aziende di cui al medesimo comma 1, se sussistono circostanze di fatto da cui si possa desumere il pericolo concreto di infiltrazioni mafiose idonee a condizionarne l'attivita'. Nel caso in cui risultino applicate le misure previste dall'articolo 94-bis, il tribunale valuta se adottare in loro sostituzione il provvedimento di cui al comma 2, lettera b).
 
 2. Il controllo giudiziario e' adottato dal tribunale per un periodo non inferiore a un anno e non superiore a tre anni. Con il provvedimento che lo dispone, il tribunale puo':
 
